@@ -1,0 +1,25 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 本地截图与调试产物
+_shots/
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# 个人求职记录（不随仓库分发）
+简历*.pdf
+简历*.docx
+投递记录*
+application*.csv
+
+# 压缩包与临时文件
+*.zip
+*.rar
+*.lnk
+*.tmp
