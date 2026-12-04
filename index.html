@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>杭州 AI 全栈实习求职看板</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- ===== Hero 区 ===== -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-top">
+      <div class="avatar">AI</div>
+      <div class="hero-info">
+        <h1>杭州 AI 全栈实习求职看板</h1>
+        <div class="subtitle">本科在读 · 工科背景 | JavaScript / Python / C++ 基础 | 目标：AI 全栈开发实习生</div>
+        <div class="hero-tags">
+          <span class="tag">📍 杭州</span>
+          <span class="tag cyan">💼 实习</span>
+          <span class="tag purple">🤖 AI 全栈</span>
+          <span class="tag green">📅 2026年10月</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 数据概览 ===== -->
+<div class="stats-row">
+  <div class="stat-card">
+    <div class="stat-value">10</div>
+    <div class="stat-label">在招真实岗位</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-value">2-8K</div>
+    <div class="stat-label">月薪范围（实习）</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-value">3</div>
+    <div class="stat-label">高匹配优先投递</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-value">6</div>
+    <div class="stat-label">核心能力缺口</div>
+  </div>
+</div>
+
+<div class="main">
+
+<!-- ===== 可视化分析区 ===== -->
+<div class="section">
+  <div class="section-title">可视化分析</div>
+  <div class="charts-grid">
+    <div class="chart-card">
+      <h3>技能匹配雷达图（现有能力 vs 岗位要求）</h3>
+      <div id="radarChart" class="chart-container"></div>
+    </div>
+    <div class="chart-card">
+      <h3>各岗位薪资对比（元/月，按22天折算）</h3>
+      <div id="salaryChart" class="chart-container"></div>
+    </div>
+    <div class="chart-card">
+      <h3>岗位匹配度分布</h3>
+      <div id="matchChart" class="chart-container"></div>
+    </div>
+    <div class="chart-card">
+      <h3>杭州各区域岗位数量分布</h3>
+      <div id="areaChart" class="chart-container"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 岗位列表 ===== -->
+<div class="section">
+  <div class="section-title">真实岗位列表（按投递优先级排序）</div>
+  <div class="job-list" id="jobListContainer"></div>
+</div>
+
+<!-- ===== 能力缺口分析 ===== -->
+<div class="section">
+  <div class="section-title">能力缺口分析</div>
+  <div class="gap-grid">
+    <div class="gap-card">
+      <h3>📊 现有技能盘点</h3>
+      <div class="gap-item">
+        <span class="gap-name">JavaScript</span>
+        <span class="gap-level level-have">已掌握基础</span>
+      </div>
+      <div class="gap-item">
+        <span class="gap-name">CSS / HTML</span>
+        <span class="gap-level level-have">已掌握基础</span>
+      </div>
+      <div class="gap-item">
+        <span class="gap-name">Python</span>
+        <span class="gap-level level-have">已掌握基础</span>
+      </div>
+      <div class="gap-item">
+        <span class="gap-name">C / C++</span>
+        <span class="gap-level level-have">课程基础</span>
+      </div>
+      <div class="gap-item">
+        <span class="gap-name">数据库</span>
+        <span class="gap-level level-learn">课程学过，需实战</span>
+      </div>
+      <div class="gap-item">
+        <span class="gap-name">通信工程专业知识</span>
+        <span class="gap-level level-have">专业对口</span>
+      </div>
+    </div>
+    <div class="gap-card">
+      <h3>🚨 核心能力缺口（求职前需补齐）</h3>
+      <div class="gap-item">
+        <span class="gap-name">React / Vue 前端框架</span>
+        <span class="gap-level level-zero">零基础</span>
+      </div>
+      <div class="gap-item">
+        <span class="gap-name">Node.js / Express 后端</span>
+        <span class="gap-level level-zero">零基础</span>
+      </div>
+      <div class="gap-item">
+        <span class="gap-name">AI / LLM 应用开发（LangChain等）</span>
+        <span class="gap-level level-zero">零基础</span>
+      </div>
+      <div class="gap-item">
+        <span class="gap-name">Git 版本控制</span>
+        <span class="gap-level level-learn">需学习</span>
+      </div>
+      <div class="gap-item">
+        <span class="gap-name">全栈项目经验</span>
+        <span class="gap-level level-zero">无项目</span>
+      </div>
+      <div class="gap-item">
+        <span class="gap-name">TypeScript</span>
+        <span class="gap-level level-zero">零基础</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 投递建议 ===== -->
+<div class="section">
+  <div class="section-title">投递策略与行动建议</div>
+  <div class="advice-list">
+    <div class="advice-item">
+      <div class="advice-num">1</div>
+      <div class="advice-content">
+        <h4>第一梯队（立即投递，3天内）：高匹配岗位</h4>
+        <p>优先投递 <strong>杭州天谷信息 AI全栈工程师</strong>（接受通信工程专业，门槛友好）和 <strong>安恒信息 AI全栈开发实习生</strong>（上市公司，有导师带，入门级）。这两个岗位匹配度最高，且对经验要求宽松，是最有希望拿到面试的。</p>
+      </div>
+    </div>
+    <div class="advice-item">
+      <div class="advice-num">2</div>
+      <div class="advice-content">
+        <h4>第二梯队（1周内）：中匹配岗位，边学边投</h4>
+        <p>投递 <strong>箴理科技</strong>（A轮AI公司，CTO带教，技术栈新）、<strong>杭电就业网 AI全栈实习生</strong>（最新发布，不限经验）、<strong>心识宇宙 AI-Native前端</strong>（偏前端，薪资好）。同时开始学习 React + Node.js 基础，争取面试时能说出基本概念。</p>
+      </div>
+    </div>
+    <div class="advice-item">
+      <div class="advice-num">3</div>
+      <div class="advice-content">
+        <h4>第三梯队（冲刺目标）：大厂/高要求岗位</h4>
+        <p><strong>阿里巴巴 AI全栈实习生</strong>（300-500元/天，薪资最高）可作为冲刺目标，但竞争激烈，建议在有1-2个小项目后再投递。同时关注 <strong>天赋智源 AI智能体</strong> 岗位，了解AI Agent方向的要求。</p>
+      </div>
+    </div>
+    <div class="advice-item">
+      <div class="advice-num">4</div>
+      <div class="advice-content">
+        <h4>简历优化建议</h4>
+        <p>当前简历偏运营/商务，需调整为技术导向：① 把"个人技能"移到顶部，突出 JavaScript/Python/C++；② 补充1-2个课程项目或自学项目（如用Python做的小工具、简单网页）；③ 求职意向改为"AI全栈开发实习生"；④ 跨境电商经历中突出"数据分析"和"工具使用"能力，与技术岗位产生关联。</p>
+      </div>
+    </div>
+    <div class="advice-item">
+      <div class="advice-num">5</div>
+      <div class="advice-content">
+        <h4>2周快速补技能路线</h4>
+        <p><strong>第1周</strong>：React 基础（组件、props、state）+ 做一个 TodoList 小项目；Node.js + Express 基础（写一个简单API）。<strong>第2周</strong>：了解 LangChain / OpenAI API 调用（做一个简单的AI聊天页面）；Git 基础操作。完成后把这2-3个小项目放到 GitHub，简历上就有项目经验了。</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<div class="footer">
+  数据来源：BOSS直聘、猎聘、实习僧、拉勾、各高校就业网 | 生成时间：2026年10月4日 | 仅供求职参考
+</div>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
