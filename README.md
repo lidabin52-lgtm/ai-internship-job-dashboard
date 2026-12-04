@@ -14,7 +14,7 @@
 
 ## 技术栈
 
-原生 HTML / CSS / JavaScript，无框架、无打包、无构建步骤。图表用 ECharts 5.5（CDN 引入）。整个项目只有四个文件，双击 `index.html` 即可运行。
+原生 HTML / CSS / JavaScript，无框架、无打包、无构建步骤。图表用 ECharts 5.5，已本地化到 `vendor/`，完全离线可用，不依赖任何 CDN。整个项目源码四个文件，双击 `index.html` 即可运行。
 
 配色是深色仪表盘风格（`#0a0e1a` 底 + 蓝紫渐变主色），卡片统一 12px 圆角、1px 描边，hover 有轻微上浮和右边框高亮。
 
@@ -27,6 +27,8 @@
 ├── js/
 │   ├── data.js         # 岗位数据（jobs 数组，10 条结构化岗位）
 │   └── app.js          # 渲染岗位卡片 + 四张 ECharts 图表初始化
+├── vendor/
+│   └── echarts.min.js  # ECharts 5.5.0（Apache-2.0），本地化以保证离线可渲染
 ├── README.md
 └── .gitignore
 ```
@@ -36,10 +38,10 @@
 ## 运行
 
 1. 下载或克隆仓库；
-2. 保持 `index.html`、`styles.css`、`js/` 三者在同一目录；
+2. 保持 `index.html`、`styles.css`、`js/`、`vendor/` 在同一目录；
 3. 双击 `index.html`，或起一个静态服务（`python -m http.server`）。
 
-因为图表走 CDN，首次打开需要联网。
+不需要联网，也不依赖 CDN——ECharts 就在 `vendor/` 里。
 
 ## 想换成自己的岗位数据
 
